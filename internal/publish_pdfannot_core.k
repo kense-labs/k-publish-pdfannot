@@ -1,4 +1,4 @@
-namespace core;
+namespace publish_pdfannot_core;
 
 import std;
 
