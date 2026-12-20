@@ -1,6 +1,6 @@
 # k-publish-pdfannot
 
-K1944 · 页面批注 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1944 · 页面批注 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 PDF 页面批注坐标与矩形合法性校验器，确保批注矩形严格落于页面 MediaBox 之内并校验批注类型。
 
@@ -11,7 +11,7 @@ PDF 页面批注坐标与矩形合法性校验器，确保批注矩形严格落�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import publish_pdfannot;`：
 
 ```sh
-k add kense-labs/k-publish-pdfannot --version "^0.1.0"
+k add kense-labs/k-publish-pdfannot --version "^0.1.1"
 k lock
 k audit
 ```
