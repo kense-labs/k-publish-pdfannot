@@ -10,13 +10,13 @@ struct AnnotPlacement {
     area: i64  = 0,
 }
 
-fn pdfannot_diagnostic(rc: i64) -> const u8[:] {
+inline fn pdfannot_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "unsupported_annotation_kind"; }
     return "annotation_rect_outside_page_mediabox";
 }
 
-fn add_annotation(kind: i64, page_w: i64, page_h: i64, x0: i64, y0: i64, x1: i64, y1: i64) -> AnnotPlacement {
+inline fn add_annotation(kind: i64, page_w: i64, page_h: i64, x0: i64, y0: i64, x1: i64, y1: i64) -> AnnotPlacement {
     if !publish_pdfannot_core::valid_annot_kind(kind) {
         return AnnotPlacement { ok: false, rc: 1, .. };
     }
